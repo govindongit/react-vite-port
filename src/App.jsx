@@ -49,19 +49,19 @@ export default function PortfolioWebsite() {
 
   const projects = [
     {
-      title: "Fashion Brand Store",
+      title: "Fashion ECom Store",
       tech: "Shopify • Liquid • JavaScript",
       desc: "High-converting fashion e-commerce experience with custom sections, optimized UX, and dynamic product flows.",
     },
     {
       title: "Agency Website",
-      tech: "Next.js • Tailwind • Framer Motion",
+      tech: "React • Tailwind • Framer Motion",
       desc: "Modern agency website focused on futuristic UI, motion effects, and AI-driven service presentation.",
     },
     {
-      title: "Mentorship Platform",
+      title: "Business Landing Page",
       tech: "React • Node.js • MongoDB",
-      desc: "Scalable mentorship platform with role-based authentication, dashboard systems, and session management.",
+      desc: "Business landing page with integrated contact form, performance optimizations, and scalable architecture for future growth.",
     },
   ];
 
@@ -178,7 +178,7 @@ export default function PortfolioWebsite() {
       {/* HERO SECTION */}
       <section
         id="home"
-        className="relative px-6 md:px-16 py-32 border-b border-white/10"
+        className="relative px-6 md:px-16 py-30 border-b border-white/10"
       >
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,255,200,0.15),transparent_25%),radial-gradient(circle_at_bottom_left,rgba(0,120,255,0.15),transparent_30%)]"></div>
 
@@ -189,7 +189,7 @@ export default function PortfolioWebsite() {
               Building Future-Ready Digital Experiences
             </div>
 
-            <h1 className="text-5xl md:text-7xl font-black leading-tight tracking-tight">
+            <h1 className="text-4xl md:text-7xl font-black leading-tight tracking-tight">
               Web Developer
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500">
                 For The AI Era
@@ -237,7 +237,7 @@ export default function PortfolioWebsite() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                 {skills.map((skill, index) => (
                   <div
                     key={index}
@@ -343,7 +343,7 @@ export default function PortfolioWebsite() {
             </p>
 
             <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-8">
-              More than websites — building digital growth systems.
+              More than websites, building digital growth systems.
             </h2>
 
             <div className="space-y-6 text-zinc-300 text-lg leading-relaxed">
@@ -401,9 +401,9 @@ export default function PortfolioWebsite() {
           </h2>
 
           <p className="mt-8 text-zinc-300 max-w-2xl mx-auto text-lg leading-relaxed">
-            Whether it’s a startup, brand, AI product, e-commerce store, or
-            enterprise platform — I can help transform your vision into a
-            scalable and high-performing web experience.
+            Whether it’s a startup, brand, e-commerce store, or enterprise
+            platform — I can help transform your vision into a scalable and
+            high-performing web experience.
           </p>
 
           <a
